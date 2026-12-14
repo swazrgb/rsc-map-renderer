@@ -1,0 +1,2736 @@
+{
+  "type" : "FeatureCollection",
+  "floor" : 1,
+  "features" : [ {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 79.0, 445.0 ], [ 80.0, 445.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 84.0, 445.0 ], [ 85.0, 445.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 279.0, 439.0 ], [ 280.0, 439.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 32,
+      "dir" : 0,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 279.0, 442.0 ], [ 280.0, 442.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 30,
+      "dir" : 0,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 82.0, 449.0 ], [ 82.0, 450.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 1,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 82.0, 453.0 ], [ 82.0, 454.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 69.0, 480.0 ], [ 69.0, 481.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 71.0, 480.0 ], [ 71.0, 481.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 78.0, 480.0 ], [ 78.0, 481.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 80.0, 480.0 ], [ 80.0, 481.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 90.0, 480.0 ], [ 90.0, 481.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 480.0 ], [ 92.0, 481.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 69.0, 483.0 ], [ 69.0, 484.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 71.0, 483.0 ], [ 71.0, 484.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 78.0, 483.0 ], [ 78.0, 484.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 80.0, 483.0 ], [ 80.0, 484.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 90.0, 483.0 ], [ 90.0, 484.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 483.0 ], [ 92.0, 484.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 69.0, 488.0 ], [ 69.0, 489.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 71.0, 488.0 ], [ 71.0, 489.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 78.0, 488.0 ], [ 78.0, 489.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 80.0, 488.0 ], [ 80.0, 489.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 90.0, 488.0 ], [ 90.0, 489.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 488.0 ], [ 92.0, 489.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 69.0, 491.0 ], [ 69.0, 492.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 71.0, 491.0 ], [ 71.0, 492.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 78.0, 491.0 ], [ 78.0, 492.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 80.0, 491.0 ], [ 80.0, 492.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 90.0, 491.0 ], [ 90.0, 492.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 491.0 ], [ 92.0, 492.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 121.0, 460.0 ], [ 121.0, 461.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 1,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 122.0, 460.0 ], [ 123.0, 460.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 0,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 121.0, 464.0 ], [ 121.0, 465.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 1,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 124.0, 465.0 ], [ 124.0, 466.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 138.0, 469.0 ], [ 138.0, 470.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 128.0, 470.0 ], [ 128.0, 471.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 136.0, 470.0 ], [ 136.0, 471.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 138.0, 474.0 ], [ 139.0, 474.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 0,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 253.0, 459.0 ], [ 253.0, 460.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 259.0, 459.0 ], [ 259.0, 460.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 251.0, 461.0 ], [ 252.0, 461.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 260.0, 462.0 ], [ 261.0, 462.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 251.0, 464.0 ], [ 252.0, 464.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 55.0, 499.0 ], [ 56.0, 499.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 56.0, 503.0 ], [ 57.0, 503.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 55.0, 508.0 ], [ 55.0, 509.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 55.0, 511.0 ], [ 56.0, 511.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 58.0, 511.0 ], [ 59.0, 511.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 513.0 ], [ 92.0, 514.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 52.0, 516.0 ], [ 52.0, 517.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 516.0 ], [ 92.0, 517.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 89.0, 517.0 ], [ 90.0, 517.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 52.0, 519.0 ], [ 53.0, 519.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 55.0, 519.0 ], [ 56.0, 519.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 64.0, 519.0 ], [ 64.0, 520.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 80.0, 521.0 ], [ 81.0, 521.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 64.0, 522.0 ], [ 65.0, 522.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 67.0, 522.0 ], [ 68.0, 522.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 79.0, 522.0 ], [ 79.0, 523.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 82.0, 522.0 ], [ 82.0, 523.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 52.0, 523.0 ], [ 52.0, 524.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 525.0 ], [ 92.0, 526.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 52.0, 526.0 ], [ 53.0, 526.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 55.0, 526.0 ], [ 56.0, 526.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 92.0, 528.0 ], [ 92.0, 529.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 89.0, 529.0 ], [ 90.0, 529.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 128.0, 517.0 ], [ 129.0, 517.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 119.0, 522.0 ], [ 120.0, 522.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 0,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 121.0, 522.0 ], [ 122.0, 522.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 0,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 123.0, 522.0 ], [ 124.0, 522.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 119.0, 523.0 ], [ 119.0, 524.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 124.0, 523.0 ], [ 124.0, 524.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 122.0, 524.0 ], [ 123.0, 524.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 124.0, 531.0 ], [ 124.0, 532.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 1,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 122.0, 532.0 ], [ 123.0, 532.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 148.0, 533.0 ], [ 148.0, 534.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 321.0, 533.0 ], [ 322.0, 533.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 320.0, 534.0 ], [ 320.0, 535.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 2,
+      "dir" : 1,
+      "openable" : true,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 206.0, 547.0 ], [ 206.0, 548.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 207.0, 551.0 ], [ 208.0, 551.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 209.0, 553.0 ], [ 209.0, 554.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 276.0, 559.0 ], [ 276.0, 560.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 279.0, 559.0 ], [ 279.0, 560.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 276.0, 562.0 ], [ 276.0, 563.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 279.0, 562.0 ], [ 279.0, 563.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 276.0, 567.0 ], [ 276.0, 568.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 279.0, 567.0 ], [ 279.0, 568.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 276.0, 570.0 ], [ 276.0, 571.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 279.0, 570.0 ], [ 279.0, 571.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 315.0, 559.0 ], [ 315.0, 560.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 307.0, 563.0 ], [ 306.0, 562.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 3,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 319.0, 566.0 ], [ 320.0, 566.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 216.0, 691.0 ], [ 216.0, 692.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 214.0, 693.0 ], [ 214.0, 694.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 216.0, 694.0 ], [ 216.0, 695.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 1,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 214.0, 695.0 ], [ 215.0, 695.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 1,
+      "dir" : 0,
+      "openable" : false,
+      "source" : "boundary"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 131.0, 460.0 ], [ 132.0, 460.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 63,
+      "dir" : 6,
+      "openable" : true,
+      "source" : "scenery"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "LineString",
+      "coordinates" : [ [ 132.0, 460.0 ], [ 133.0, 460.0 ] ]
+    },
+    "properties" : {
+      "kind" : "door",
+      "id" : 63,
+      "dir" : 6,
+      "openable" : true,
+      "source" : "scenery"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 276.0, 433.0 ], [ 283.0, 433.0 ], [ 283.0, 439.0 ], [ 276.0, 439.0 ], [ 276.0, 433.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 449,
+      "id" : 107,
+      "name" : "Witch",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 10,
+      "attack" : 35,
+      "strength" : 30,
+      "defense" : 25,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "She's got warts"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 278.5, 433.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 449,
+      "id" : 107,
+      "name" : "Witch",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 10,
+      "attack" : 35,
+      "strength" : 30,
+      "defense" : 25,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "She's got warts",
+      "box" : [ 276, 433, 283, 439 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 276.0, 433.0 ], [ 283.0, 433.0 ], [ 283.0, 439.0 ], [ 276.0, 439.0 ], [ 276.0, 433.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 450,
+      "id" : 108,
+      "name" : "Black Knight",
+      "aggressive" : false,
+      "combatLevel" : 46,
+      "hits" : 42,
+      "attack" : 45,
+      "strength" : 48,
+      "defense" : 50,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "A sinister looking knight"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 277.5, 434.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 450,
+      "id" : 108,
+      "name" : "Black Knight",
+      "aggressive" : false,
+      "combatLevel" : 46,
+      "hits" : 42,
+      "attack" : 45,
+      "strength" : 48,
+      "defense" : 50,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "A sinister looking knight",
+      "box" : [ 276, 433, 283, 439 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 276.0, 433.0 ], [ 283.0, 433.0 ], [ 283.0, 439.0 ], [ 276.0, 439.0 ], [ 276.0, 433.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 451,
+      "id" : 109,
+      "name" : "Greldo",
+      "aggressive" : false,
+      "combatLevel" : 7,
+      "hits" : 5,
+      "attack" : 8,
+      "strength" : 9,
+      "defense" : 9,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "A small green warty creature"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 276.5, 435.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 451,
+      "id" : 109,
+      "name" : "Greldo",
+      "aggressive" : false,
+      "combatLevel" : 7,
+      "hits" : 5,
+      "attack" : 8,
+      "strength" : 9,
+      "defense" : 9,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "A small green warty creature",
+      "box" : [ 276, 433, 283, 439 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 269.0, 433.0 ], [ 280.0, 433.0 ], [ 280.0, 444.0 ], [ 269.0, 444.0 ], [ 269.0, 433.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 452,
+      "id" : 100,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He's here to guard this fortress"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 274.5, 438.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 452,
+      "id" : 100,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He's here to guard this fortress",
+      "box" : [ 269, 433, 280, 444 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 267.0, 434.0 ], [ 278.0, 434.0 ], [ 278.0, 445.0 ], [ 267.0, 445.0 ], [ 267.0, 434.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 453,
+      "id" : 100,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He's here to guard this fortress"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 272.5, 439.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 453,
+      "id" : 100,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He's here to guard this fortress",
+      "box" : [ 267, 434, 278, 445 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 135.0, 446.0 ], [ 146.0, 446.0 ], [ 146.0, 457.0 ], [ 135.0, 457.0 ], [ 135.0, 446.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 454,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 140.5, 451.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 454,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here",
+      "box" : [ 135, 446, 146, 457 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 133.0, 448.0 ], [ 144.0, 448.0 ], [ 144.0, 459.0 ], [ 133.0, 459.0 ], [ 133.0, 448.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 455,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 138.5, 453.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 455,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here",
+      "box" : [ 133, 448, 144, 459 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 137.0, 451.0 ], [ 148.0, 451.0 ], [ 148.0, 462.0 ], [ 137.0, 462.0 ], [ 137.0, 451.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 456,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 142.5, 456.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 456,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here",
+      "box" : [ 137, 451, 148, 462 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 138.0, 451.0 ], [ 143.0, 451.0 ], [ 143.0, 464.0 ], [ 138.0, 464.0 ], [ 138.0, 451.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 457,
+      "id" : 18,
+      "name" : "Captain Rovin",
+      "aggressive" : false,
+      "combatLevel" : 51,
+      "hits" : 65,
+      "attack" : 40,
+      "strength" : 30,
+      "defense" : 70,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "The head of the palace guard"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 139.5, 457.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 457,
+      "id" : 18,
+      "name" : "Captain Rovin",
+      "aggressive" : false,
+      "combatLevel" : 51,
+      "hits" : 65,
+      "attack" : 40,
+      "strength" : 30,
+      "defense" : 70,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "The head of the palace guard",
+      "box" : [ 138, 451, 143, 464 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 135.0, 457.0 ], [ 146.0, 457.0 ], [ 146.0, 468.0 ], [ 135.0, 468.0 ], [ 135.0, 457.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 458,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 140.5, 462.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 458,
+      "id" : 65,
+      "name" : "Guard",
+      "aggressive" : false,
+      "combatLevel" : 28,
+      "hits" : 22,
+      "attack" : 31,
+      "strength" : 31,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 60,
+      "description" : "He tries to keep order around here",
+      "box" : [ 135, 457, 146, 468 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 97.0, 484.0 ], [ 100.0, 484.0 ], [ 100.0, 488.0 ], [ 97.0, 488.0 ], [ 97.0, 484.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 459,
+      "id" : 49,
+      "name" : "Bear",
+      "aggressive" : false,
+      "combatLevel" : 0,
+      "hits" : 3,
+      "attack" : 0,
+      "strength" : 0,
+      "defense" : 0,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "A  bear"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 98.5, 485.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 459,
+      "id" : 49,
+      "name" : "Bear",
+      "aggressive" : false,
+      "combatLevel" : 0,
+      "hits" : 3,
+      "attack" : 0,
+      "strength" : 0,
+      "defense" : 0,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "A  bear",
+      "box" : [ 97, 484, 100, 488 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 112.0, 519.0 ], [ 123.0, 519.0 ], [ 123.0, 530.0 ], [ 112.0, 530.0 ], [ 112.0, 519.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 460,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 117.5, 524.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 460,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens",
+      "box" : [ 112, 519, 123, 530 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 106.0, 528.0 ], [ 117.0, 528.0 ], [ 117.0, 539.0 ], [ 106.0, 539.0 ], [ 106.0, 528.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 461,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 111.5, 533.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 461,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens",
+      "box" : [ 106, 528, 117, 539 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 102.0, 532.0 ], [ 109.0, 532.0 ], [ 109.0, 537.0 ], [ 102.0, 537.0 ], [ 102.0, 532.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 462,
+      "id" : 37,
+      "name" : "Weaponsmaster",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 20,
+      "attack" : 35,
+      "strength" : 28,
+      "defense" : 20,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 88,
+      "description" : "The phoenix gang quartermaster"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 105.5, 535.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 462,
+      "id" : 37,
+      "name" : "Weaponsmaster",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 20,
+      "attack" : 35,
+      "strength" : 28,
+      "defense" : 20,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 88,
+      "description" : "The phoenix gang quartermaster",
+      "box" : [ 102, 532, 109, 537 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 205.0, 538.0 ], [ 216.0, 538.0 ], [ 216.0, 549.0 ], [ 205.0, 549.0 ], [ 205.0, 538.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 463,
+      "id" : 34,
+      "name" : "spider",
+      "aggressive" : false,
+      "combatLevel" : 2,
+      "hits" : 2,
+      "attack" : 5,
+      "strength" : 1,
+      "defense" : 2,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 82,
+      "description" : "Incey wincey"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 210.5, 543.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 463,
+      "id" : 34,
+      "name" : "spider",
+      "aggressive" : false,
+      "combatLevel" : 2,
+      "hits" : 2,
+      "attack" : 5,
+      "strength" : 1,
+      "defense" : 2,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 82,
+      "description" : "Incey wincey",
+      "box" : [ 205, 538, 216, 549 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 283.0, 518.0 ], [ 294.0, 518.0 ], [ 294.0, 529.0 ], [ 283.0, 529.0 ], [ 283.0, 518.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 464,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 288.5, 523.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 464,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens",
+      "box" : [ 283, 518, 294, 529 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 148.0, 554.0 ], [ 153.0, 554.0 ], [ 153.0, 558.0 ], [ 148.0, 558.0 ], [ 148.0, 554.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 465,
+      "id" : 112,
+      "name" : "Valaine",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 10,
+      "attack" : 35,
+      "strength" : 30,
+      "defense" : 25,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "She runs the champion's store"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 151.5, 555.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 465,
+      "id" : 112,
+      "name" : "Valaine",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 10,
+      "attack" : 35,
+      "strength" : 30,
+      "defense" : 25,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "She runs the champion's store",
+      "box" : [ 148, 554, 153, 558 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 199.0, 542.0 ], [ 210.0, 542.0 ], [ 210.0, 553.0 ], [ 199.0, 553.0 ], [ 199.0, 542.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 466,
+      "id" : 34,
+      "name" : "spider",
+      "aggressive" : false,
+      "combatLevel" : 2,
+      "hits" : 2,
+      "attack" : 5,
+      "strength" : 1,
+      "defense" : 2,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 82,
+      "description" : "Incey wincey"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 204.5, 547.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 466,
+      "id" : 34,
+      "name" : "spider",
+      "aggressive" : false,
+      "combatLevel" : 2,
+      "hits" : 2,
+      "attack" : 5,
+      "strength" : 1,
+      "defense" : 2,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 82,
+      "description" : "Incey wincey",
+      "box" : [ 199, 542, 210, 553 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 217.0, 546.0 ], [ 228.0, 546.0 ], [ 228.0, 557.0 ], [ 217.0, 557.0 ], [ 217.0, 546.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 467,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 222.5, 551.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 467,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky",
+      "box" : [ 217, 546, 228, 557 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 200.0, 547.0 ], [ 211.0, 547.0 ], [ 211.0, 558.0 ], [ 200.0, 558.0 ], [ 200.0, 547.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 468,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 205.5, 552.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 468,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky",
+      "box" : [ 200, 547, 211, 558 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 205.0, 548.0 ], [ 216.0, 548.0 ], [ 216.0, 559.0 ], [ 205.0, 559.0 ], [ 205.0, 548.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 469,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 210.5, 553.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 469,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky",
+      "box" : [ 205, 548, 216, 559 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 212.0, 548.0 ], [ 223.0, 548.0 ], [ 223.0, 559.0 ], [ 212.0, 559.0 ], [ 212.0, 548.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 470,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 217.5, 553.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 470,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky",
+      "box" : [ 212, 548, 223, 559 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 218.0, 549.0 ], [ 229.0, 549.0 ], [ 229.0, 560.0 ], [ 218.0, 560.0 ], [ 218.0, 549.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 471,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 223.5, 554.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 471,
+      "id" : 80,
+      "name" : "Ghost",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 25,
+      "attack" : 23,
+      "strength" : 23,
+      "defense" : 30,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 97,
+      "description" : "Ooh spooky",
+      "box" : [ 218, 549, 229, 560 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 316.0, 544.0 ], [ 323.0, 544.0 ], [ 323.0, 551.0 ], [ 316.0, 551.0 ], [ 316.0, 544.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 472,
+      "id" : 142,
+      "name" : "Barmaid",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 10,
+      "attack" : 35,
+      "strength" : 30,
+      "defense" : 25,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "a pretty barmaid"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 321.5, 547.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 472,
+      "id" : 142,
+      "name" : "Barmaid",
+      "aggressive" : false,
+      "combatLevel" : 25,
+      "hits" : 10,
+      "attack" : 35,
+      "strength" : 30,
+      "defense" : 25,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "a pretty barmaid",
+      "box" : [ 316, 544, 323, 551 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 301.0, 559.0 ], [ 315.0, 559.0 ], [ 315.0, 567.0 ], [ 301.0, 567.0 ], [ 301.0, 559.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 473,
+      "id" : 110,
+      "name" : "Sir Amik Varze",
+      "aggressive" : false,
+      "combatLevel" : 56,
+      "hits" : 52,
+      "attack" : 55,
+      "strength" : 58,
+      "defense" : 60,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "The leader of the white knights"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 305.5, 563.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 473,
+      "id" : 110,
+      "name" : "Sir Amik Varze",
+      "aggressive" : false,
+      "combatLevel" : 56,
+      "hits" : 52,
+      "attack" : 55,
+      "strength" : 58,
+      "defense" : 60,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "The leader of the white knights",
+      "box" : [ 301, 559, 315, 567 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 209.0, 614.0 ], [ 220.0, 614.0 ], [ 220.0, 625.0 ], [ 209.0, 625.0 ], [ 209.0, 614.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 474,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 214.5, 619.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 474,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens",
+      "box" : [ 209, 614, 220, 625 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 128.0, 653.0 ], [ 139.0, 653.0 ], [ 139.0, 664.0 ], [ 128.0, 664.0 ], [ 128.0, 653.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 475,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 133.5, 658.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 475,
+      "id" : 11,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of runescapes many citizens",
+      "box" : [ 128, 653, 139, 664 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 310.0, 658.0 ], [ 321.0, 658.0 ], [ 321.0, 669.0 ], [ 310.0, 669.0 ], [ 310.0, 658.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 476,
+      "id" : 72,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of Runescapes many citizens"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 315.5, 663.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 476,
+      "id" : 72,
+      "name" : "Man",
+      "aggressive" : false,
+      "combatLevel" : 9,
+      "hits" : 7,
+      "attack" : 11,
+      "strength" : 11,
+      "defense" : 8,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 61,
+      "description" : "One of Runescapes many citizens",
+      "box" : [ 310, 658, 321, 669 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 207.0, 687.0 ], [ 218.0, 687.0 ], [ 218.0, 698.0 ], [ 207.0, 698.0 ], [ 207.0, 687.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 477,
+      "id" : 81,
+      "name" : "Wizard",
+      "aggressive" : false,
+      "combatLevel" : 16,
+      "hits" : 14,
+      "attack" : 18,
+      "strength" : 18,
+      "defense" : 15,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 72,
+      "description" : "An old wizard"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 212.5, 692.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 477,
+      "id" : 81,
+      "name" : "Wizard",
+      "aggressive" : false,
+      "combatLevel" : 16,
+      "hits" : 14,
+      "attack" : 18,
+      "strength" : 18,
+      "defense" : 15,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 72,
+      "description" : "An old wizard",
+      "box" : [ 207, 687, 218, 698 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 211.0, 689.0 ], [ 220.0, 689.0 ], [ 220.0, 699.0 ], [ 211.0, 699.0 ], [ 211.0, 689.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 478,
+      "id" : 17,
+      "name" : "Traiborn the wizard",
+      "aggressive" : false,
+      "combatLevel" : 12,
+      "hits" : 3,
+      "attack" : 20,
+      "strength" : 10,
+      "defense" : 15,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "An old wizard"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 217.5, 695.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 478,
+      "id" : 17,
+      "name" : "Traiborn the wizard",
+      "aggressive" : false,
+      "combatLevel" : 12,
+      "hits" : 3,
+      "attack" : 20,
+      "strength" : 10,
+      "defense" : 15,
+      "attackable" : false,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 30,
+      "description" : "An old wizard",
+      "box" : [ 211, 689, 220, 699 ]
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Polygon",
+      "coordinates" : [ [ [ 207.0, 691.0 ], [ 218.0, 691.0 ], [ 218.0, 702.0 ], [ 207.0, 702.0 ], [ 207.0, 691.0 ] ] ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 479,
+      "id" : 81,
+      "name" : "Wizard",
+      "aggressive" : false,
+      "combatLevel" : 16,
+      "hits" : 14,
+      "attack" : 18,
+      "strength" : 18,
+      "defense" : 15,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 72,
+      "description" : "An old wizard"
+    }
+  }, {
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ 212.5, 696.5 ]
+    },
+    "properties" : {
+      "kind" : "npcSpawn",
+      "serverIndex" : 479,
+      "id" : 81,
+      "name" : "Wizard",
+      "aggressive" : false,
+      "combatLevel" : 16,
+      "hits" : 14,
+      "attack" : 18,
+      "strength" : 18,
+      "defense" : 15,
+      "attackable" : true,
+      "ranged" : false,
+      "members" : false,
+      "respawnTime" : 72,
+      "description" : "An old wizard",
+      "box" : [ 207, 691, 218, 702 ]
+    }
+  } ]
+}
